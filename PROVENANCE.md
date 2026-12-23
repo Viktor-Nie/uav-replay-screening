@@ -31,7 +31,7 @@ The English benchmark covers 215 texts from eight source families. A separate [r
 
 ## C01–C04 and the 12 synthetic traces
 
-An AI tool proposed the initial formulas. The first author designed the traces and reports independently rederiving all four formulas and repeating the calculations. The [5 December correction](https://github.com/Viktor-Nie/uav-replay-reproduction/commit/b8c89be10f57b0c661571cdd6f11950a0b3bd40d) updated attribution and checksums. Timestamps and speeds stayed the same.
+An AI tool proposed the initial formulas. The first author designed the traces and reports independently rederiving all four formulas and repeating the calculations. The [5 December correction](#trajectory-correction) updated attribution and checksums. Timestamps and speeds stayed the same.
 
 | Rule | Sampled speed (m/s) | Satisfied | Violated | Pending at trace end |
 | --- | --- | ---: | ---: | ---: |
@@ -44,7 +44,15 @@ These [12 traces](provenance/synthetic-checks.csv) belong to the 102-case suite.
 
 ## Archive references
 
-- [Zenodo r20](https://doi.org/10.5281/zenodo.25511105) matches [Window_screen.zip](supplementary/Window_screen.zip). Its `DATA_ACCESS.md` lists RflyMAD and EuRoC providers. The inputs are the study archive, [follow-up results](supplementary/Follow_up_results.zip) and [training composition data](companions/threshold_composition_source.zip).
+- Use the [Zenodo r20.1 kit](https://doi.org/10.5281/zenodo.25553037) for the manuscript. It includes a verifier and a manifest of this snapshot. The [repository supplement](supplementary/Window_screen.zip) retains the screening code and results of [r20](https://doi.org/10.5281/zenodo.25511105) with updated access instructions and checksums. Both packages list the RflyMAD and EuRoC providers in `DATA_ACCESS.md`. The inputs are the study archive, [follow-up results](supplementary/Follow_up_results.zip) and [training composition data](companions/threshold_composition_source.zip).
 - Supplementary §39.3, Table S79 corresponds to S21 in the follow-up archive. The RTAMT CSV contains 84 archived cases, 256 binary cases and one boundary control.
-- The [baseline](https://github.com/Viktor-Nie/uav-replay-reproduction/tree/b49f306d454514a42c40de90ea85c99b615b7089) supplies the [software citation](provenance/baseline.cff), [companion index](companions/README.md) and [source bundle](software/lineage-source.bundle) for the external event audit. Figure 9 in the index is Figure 4 in the manuscript.
+- The [baseline](#baseline-inputs) supplies the [software citation](provenance/baseline.cff), [companion index](companions/README.md) and [source bundle](software/lineage-source.bundle) for the external event audit. Figure 9 in the index is Figure 4 in the manuscript.
 - The study archive includes three unchanged [IDF_DS v1.0](https://doi.org/10.5281/zenodo.16992976) files by Cesar Garcia Gascon and contributors ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). See `data/external/idf_ds_lap120_verified_v34/ATTRIBUTION.md`.
+
+## Trajectory correction
+
+On 5 December 2026, revision `b8c89be10f57b0c661571cdd6f11950a0b3bd40d` corrected the design attribution in its parent `c620f2fae7fae7b0b5da91d793fc7126565e5136`. Across the twelve files in `data/monitor/original_12/`, only the `input_origin` field changed. All 132 timestamp and speed pairs are identical. The [study archive](software/frozen-study.zip) contains the corrected files. See the [case results](provenance/synthetic-checks.csv) for the verdicts.
+
+## Baseline inputs
+
+The [study archive](software/frozen-study.zip), [follow-up results](supplementary/Follow_up_results.zip) and [training data](companions/threshold_composition_source.zip) match the files at revisions `d6b869508f28544c0bf109246223a2e1d2b7b367` and `b49f306d454514a42c40de90ea85c99b615b7089`. The 24 companion ZIPs also match. These identifiers record the source history. To check the files offline, run `python window_screen/verify_snapshot.py SNAPSHOT_ROOT` from the extracted Zenodo r20.1 kit, replacing `SNAPSHOT_ROOT` with this repository's root directory. Add `--full` to check all 49 files.

@@ -3,7 +3,7 @@
 The graph connects each monitoring rule to its parameters and the flight observations used in replay. This repository contains the study inputs, implementation and results. See the companion index for the data needed to reproduce each experiment.
 
 
-Download the study software and inputs, 24 companion archives and follow-up scripts and results from this revision. The 12 synthetic test trajectories, including their timestamps and speed values, are in data/monitor/original_12/ inside the study ZIP. The [5 December 2026 correction](https://github.com/Viktor-Nie/uav-replay-reproduction/commit/b8c89be10f57b0c661571cdd6f11950a0b3bd40d) updated their design attribution and file checksums. All timestamps, speed values and experimental outcomes remained unchanged.
+Download the study software and inputs, 24 companion archives and follow-up scripts and results from this revision. The 12 synthetic test trajectories, including their timestamps and speed values, are in data/monitor/original_12/ inside the study ZIP. The [5 December 2026 correction](PROVENANCE.md#trajectory-correction) updated their design attribution and file checksums. All timestamps, speed values and experimental outcomes remained unchanged.
 
 The companion index lists all 24 archives by experiment and identifies the ones that require an upstream flight log. The follow-up results also include quantity checks, language baselines, monitor comparisons and replay summaries.
 
