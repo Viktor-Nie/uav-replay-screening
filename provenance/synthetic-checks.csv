@@ -1,0 +1,13 @@
+case_id,samples,verdict,invariant_violations,response_triggers,responses_recovered,responses_expired,responses_pending
+C01_01,11,satisfied,0,0,0,0,0
+C01_02,11,violated,1,0,0,0,0
+C01_03,11,satisfied,0,0,0,0,0
+C02_01,11,satisfied,0,0,0,0,0
+C02_02,11,violated,1,0,0,0,0
+C02_03,11,satisfied,0,0,0,0,0
+C03_01,11,satisfied,0,2,2,0,0
+C03_02,11,violated,0,2,1,1,0
+C03_03,11,inconclusive_end_of_trace,0,4,2,0,2
+C04_01,11,satisfied,0,2,2,0,0
+C04_02,11,violated,0,2,1,1,0
+C04_03,11,inconclusive_end_of_trace,0,4,2,0,2

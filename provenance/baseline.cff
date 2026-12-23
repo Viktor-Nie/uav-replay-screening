@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the study software and specify the commit used."
+type: software
+title: "Traceable UAV requirement formalization and offline monitoring with a knowledge graph"
+authors:
+  - family-names: Ni
+    given-names: Weikai
+  - family-names: Li
+    given-names: Zhen
+  - family-names: Ma
+    given-names: Yunan
+  - family-names: Xing
+    given-names: Chao
+repository-code: "https://github.com/Viktor-Nie/uav-replay-reproduction"
